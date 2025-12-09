@@ -1,0 +1,80 @@
+.timeline {
+    position: sticky;
+    top: 80px;
+    width: 100%;
+    padding: 16px 12px;
+    background-color: var(--color-wrapper);
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+    border-radius: var(--border-radius);
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.century {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 8px 10px;
+    background-color: transparent;
+    border: none;
+    cursor: pointer;
+    transition: background-color var(--transition-medium), transform var(--transition-medium);
+    border-radius: var(--border-radius);
+    width: 100%;
+}
+
+.century:hover {
+    background-color: var(--color-block-background-light-gray);
+    transform: translateX(4px);
+}
+
+.century.active {
+    background-color: var(--color-accent);
+}
+
+.century.active .centuryLabel {
+    color: var(--color-wrapper);
+    font-weight: var(--font-weight-semibold);
+}
+
+.centuryLabel {
+    font-size: var(--font-size-standart);
+    color: var(--color-secondary);
+    margin-bottom: 6px;
+    text-align: center;
+    white-space: nowrap;
+}
+
+.centuryLine {
+    width: 60%;
+    height: 2px;
+    background-color: var(--color-block-background-dark-gray);
+    border-radius: 1px;
+}
+
+/* Адаптив: горизонтальная линейка на мобильных */
+@media (max-width: 768px) {
+    .timeline {
+        position: relative;
+        top: auto;
+        flex-direction: row;
+        width: 100%;
+        padding: 12px;
+        justify-content: center;
+        gap: 12px;
+        border-radius: var(--border-radius);
+        box-shadow: none;
+    }
+    .century {
+        padding: 6px 8px;
+    }
+    .centuryLabel {
+        font-size: 14px;
+        margin-bottom: 4px;
+    }
+    .centuryLine {
+        width: 100%;
+        height: 2px;
+    }
+}

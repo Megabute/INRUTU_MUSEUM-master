@@ -1,0 +1,97 @@
+.HistoricalFiguresPage {
+    padding: 40px 24px;
+    max-width: var(--width-main-content);
+    margin: 0 auto;
+    min-height: 100vh;
+}
+
+.ContentLayout {
+    display: flex;
+    gap: 24px;
+    align-items: flex-start;
+}
+
+.Sidebar {
+    position: sticky;
+    top: 100px;
+    flex: 0 0 180px;
+    align-self: flex-start;
+}
+
+.FiguresGrid {
+    display: flex;
+    flex-direction: column;
+    gap: 40px;
+    width: 100%;
+    padding: 24px;
+    background: var(--c-white);
+    border-radius: var(--border-radius);
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+.CenturySection {
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+}
+
+.CenturyTitle {
+    font-size: 24px;
+    color: var(--c-dark-blue);
+    font-weight: var(--font-weight-semibold);
+    margin: 0;
+    padding-bottom: 16px;
+    border-bottom: 1px solid rgba(0, 0, 0, 0.1);
+}
+
+.FigureCards {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+    gap: 24px;
+}
+
+.StatusMessage {
+    padding: 16px;
+    background: var(--c-white);
+    border-radius: var(--border-radius);
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+    color: var(--c-dark-blue);
+}
+
+.Error {
+    color: #c0392b;
+}
+
+@media (max-width: 768px) {
+    .HistoricalFiguresPage {
+        padding: 24px 16px;
+    }
+
+    .ContentLayout {
+        flex-direction: column;
+    }
+
+    .Sidebar {
+        position: relative;
+        top: auto;
+        width: 100%;
+    }
+    
+    .FiguresGrid {
+        padding: 16px;
+        gap: 32px;
+    }
+    
+    .CenturySection {
+        gap: 16px;
+    }
+    
+    .CenturyTitle {
+        font-size: 20px;
+        padding-bottom: 12px;
+    }
+    
+    .FigureCards {
+        gap: 16px;
+    }
+} 
